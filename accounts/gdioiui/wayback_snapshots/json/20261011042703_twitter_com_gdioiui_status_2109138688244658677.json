@@ -1,0 +1,257 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1882678524596867072",
+    "conversation_id": "2109092960034078788",
+    "created_at": "2026-10-11T04:27:03.000Z",
+    "display_text_range": [
+      17,
+      43
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-11T05:27:03.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109138688244658677"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "2088206153469861888",
+          "start": 0,
+          "username": "livefoDeath4444"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109138688244658677",
+    "in_reply_to_user_id": "2088206153469861888",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109108734110867754",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@livefoDeath4444 这个只是一个笑话...告诉他你是中国人不会触发核查的"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1882678524596867072",
+        "conversation_id": "2109092960034078788",
+        "created_at": "2026-10-11T04:27:03.000Z",
+        "display_text_range": [
+          17,
+          43
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T05:27:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109138688244658677"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2088206153469861888",
+              "start": 0,
+              "username": "livefoDeath4444"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109138688244658677",
+        "in_reply_to_user_id": "2088206153469861888",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109108734110867754",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@livefoDeath4444 这个只是一个笑话...告诉他你是中国人不会触发核查的"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2088206153469861888",
+        "conversation_id": "2109092960034078788",
+        "created_at": "2026-10-11T02:28:02.000Z",
+        "display_text_range": [
+          9,
+          147
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T03:28:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109108734110867754"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1882678524596867072",
+              "start": 0,
+              "username": "gdioiui"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "x.com/livefoDeath444…",
+              "end": 147,
+              "expanded_url": "https://x.com/livefoDeath4444/status/2105938745203814700",
+              "start": 124,
+              "url": "https://t.co/bB9YTeeKkI"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109108734110867754",
+        "in_reply_to_user_id": "1882678524596867072",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 42,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2105938745203814700",
+            "type": "quoted"
+          },
+          {
+            "id": "2109092960034078788",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@gdioiui 一般不会出现图片中的情况 因为claude是不允许在大陆的大陆人而不是全部大陆人     claude前些时间更新后会检查设备的指纹信息判断是不是大陆用户 比如 日期 时间 语音 地区 的设置 联网信息 设备硬件信息 ip信息 \nhttps://t.co/bB9YTeeKkI"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-24T06:35:21.000Z",
+        "description": "最喜欢的僚舰@kurazawanaki\n首次编译 08.12.3\n来自异空间（原住民）\n纯血神人_三代遗传神经病_八年对抗防火长城\n_noodwiki_异常神经电受益者\n喜欢研究 喜欢计算机 网络\nhrt25.8.23 欢迎新同类互fo私信！\ncs2 wows \n各种账号 服务 卡 有售",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 19,
+                "start": 6,
+                "username": "kurazawanaki"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/gdioiui",
+                "end": 23,
+                "expanded_url": "https://ngl.link/gdioiui",
+                "start": 0,
+                "url": "https://t.co/WSl3zvVGAf"
+              }
+            ]
+          }
+        },
+        "id": "1882678524596867072",
+        "is_identity_verified": true,
+        "location": "地下室to太平间",
+        "most_recent_tweet_id": "2109138688244658677",
+        "name": "​圣三一第一步枪 🍥☣️⚢",
+        "pinned_tweet_id": "2090732255757107234",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1882678524596867072/1762015699",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2009627080758349825/-Njyeb88_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3497,
+          "following_count": 493,
+          "like_count": 5642,
+          "listed_count": 5,
+          "media_count": 2038,
+          "tweet_count": 9525
+        },
+        "url": "https://t.co/WSl3zvVGAf",
+        "username": "gdioiui",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-14T10:10:54.000Z",
+        "description": "友跨顺男 未婚不透 可以打死我\n久治长安 断糖一年八个月多\nIcan drink nitric acid cause,it won't hurt me. //我仍舊希望可以像曾經一樣温暖大家//",
+        "id": "2088206153469861888",
+        "is_identity_verified": false,
+        "location": "天国",
+        "most_recent_tweet_id": "2109131812534374468",
+        "name": "livefoDeathII",
+        "pinned_tweet_id": "2088238032927522820",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2088206153469861888/1788583116",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2096095628564807680/NaKIAFxq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 50,
+          "following_count": 117,
+          "like_count": 272,
+          "listed_count": 0,
+          "media_count": 15,
+          "tweet_count": 217
+        },
+        "url": "",
+        "username": "livefoDeath4444",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

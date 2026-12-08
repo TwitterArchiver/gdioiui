@@ -1,0 +1,318 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1882678524596867072",
+    "conversation_id": "2110625095802909133",
+    "created_at": "2026-10-15T23:13:43.000Z",
+    "display_text_range": [
+      18,
+      28
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-16T00:13:43.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2110871774514774209"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 7,
+          "id": "2092545085691047936",
+          "start": 0,
+          "username": "CAgf0p"
+        },
+        {
+          "end": 17,
+          "id": "1854921049990643712",
+          "start": 8,
+          "username": "QanQan77"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110871774514774209",
+    "in_reply_to_user_id": "2092545085691047936",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110641417056096741",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@CAgf0p @QanQan77 第五咖啡厅里有人卖呢"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1882678524596867072",
+        "conversation_id": "2110625095802909133",
+        "created_at": "2026-10-15T23:13:43.000Z",
+        "display_text_range": [
+          18,
+          28
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T00:13:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110871774514774209"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2092545085691047936",
+              "start": 0,
+              "username": "CAgf0p"
+            },
+            {
+              "end": 17,
+              "id": "1854921049990643712",
+              "start": 8,
+              "username": "QanQan77"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110871774514774209",
+        "in_reply_to_user_id": "2092545085691047936",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110641417056096741",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@CAgf0p @QanQan77 第五咖啡厅里有人卖呢"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2092545085691047936",
+        "conversation_id": "2110625095802909133",
+        "created_at": "2026-10-15T07:58:22.000Z",
+        "display_text_range": [
+          10,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T08:58:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110641417056096741"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1854921049990643712",
+              "start": 0,
+              "username": "QanQan77"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110641417056096741",
+        "in_reply_to_user_id": "1854921049990643712",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1120,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110640908186304763",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@QanQan77 谢谢你"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-24T06:35:21.000Z",
+        "description": "最喜欢的僚舰@kurazawanaki\n首次编译 08.12.3\n来自异空间（原住民）\n纯血神人_三代遗传神经病_八年对抗防火长城\n_noodwiki_异常神经电受益者\n喜欢研究 喜欢计算机 网络\nhrt25.8.23 欢迎新同类互fo私信！\ncs2 wows \n各种账号 服务 卡 有售",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 19,
+                "start": 6,
+                "username": "kurazawanaki"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/gdioiui",
+                "end": 23,
+                "expanded_url": "https://ngl.link/gdioiui",
+                "start": 0,
+                "url": "https://t.co/WSl3zvVGAf"
+              }
+            ]
+          }
+        },
+        "id": "1882678524596867072",
+        "is_identity_verified": true,
+        "location": "地下室to太平间",
+        "most_recent_tweet_id": "2110871774514774209",
+        "name": "​圣三一第一步枪 🍥☣️⚢",
+        "pinned_tweet_id": "2090732255757107234",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1882678524596867072/1762015699",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2009627080758349825/-Njyeb88_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3524,
+          "following_count": 495,
+          "like_count": 5722,
+          "listed_count": 5,
+          "media_count": 2050,
+          "tweet_count": 9579
+        },
+        "url": "https://t.co/WSl3zvVGAf",
+        "username": "gdioiui",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-26T09:34:28.000Z",
+        "description": "苦逼大学生一个｜赌狗一个｜16岁开始玩crypto ，没有理性只有高杠杆赌博｜目标是成为高薪牛马｜精神病患者｜吃糖25’02’21～25’03’21🍥｜\n\n最爱@beishang7891 @beishang10086\n妹妹@xian_zi17640\n里推@CA20270221",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 93,
+                "start": 80,
+                "username": "beishang7891"
+              },
+              {
+                "end": 108,
+                "start": 94,
+                "username": "beishang10086"
+              },
+              {
+                "end": 124,
+                "start": 111,
+                "username": "xian_zi17640"
+              },
+              {
+                "end": 138,
+                "start": 127,
+                "username": "CA20270221"
+              }
+            ]
+          }
+        },
+        "id": "2092545085691047936",
+        "is_identity_verified": true,
+        "location": "Moon",
+        "most_recent_tweet_id": "2110787597199151136",
+        "name": "CA",
+        "pinned_tweet_id": "2110625095802909133",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2092545085691047936/1791950640",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092547016832466944/XPh5JwxL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 750,
+          "following_count": 865,
+          "like_count": 3234,
+          "listed_count": 0,
+          "media_count": 136,
+          "tweet_count": 1438
+        },
+        "url": "",
+        "username": "CAgf0p",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-11-08T16:17:05.000Z",
+        "description": "带证含糖🍥/同类互fo喵/偶尔发点涩涩~/中科院某所硕士在读大模型方向/控梦高手/多意识体(四位)/性瘾/双相但永远不发负面情绪内容\n杯子:@Mag1ceye",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 79,
+                "start": 70,
+                "username": "Mag1ceye"
+              }
+            ]
+          }
+        },
+        "id": "1854921049990643712",
+        "is_identity_verified": false,
+        "location": "London, England",
+        "most_recent_tweet_id": "2110745555907616863",
+        "name": "蛋挞喵🍥🏳‍⚧️",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2084165169987600384/fNQKSoHb_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2757,
+          "following_count": 863,
+          "like_count": 344,
+          "listed_count": 4,
+          "media_count": 35,
+          "tweet_count": 313
+        },
+        "url": "",
+        "username": "QanQan77",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}
